@@ -1,0 +1,46 @@
+{
+  "name": "clude-cloud",
+  "version": "0.1.0",
+  "description": "Cloud providers for Clude — Supabase storage + Voyage AI embeddings",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "ai",
+    "memory",
+    "agents",
+    "supabase",
+    "voyage",
+    "embeddings",
+    "clude"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Pixl64 LLP",
+    "email": "seb@clude.io"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sebbsssss/clude"
+  },
+  "homepage": "https://clude.io",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.99.0",
+    "@types/node": "^25.4.0",
+    "typescript": "^5.9.3"
+  }
+}
